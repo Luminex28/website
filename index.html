@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0c0e11">
+<title>Swetank Pandey — Independent Developer</title>
+<meta name="description" content="Swetank Pandey — independent web designer and developer. Now taking freelance commissions.">
+<meta property="og:title" content="Swetank Pandey — Independent Developer">
+<meta property="og:description" content="Websites, quietly crafted. Now taking freelance commissions.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Cardo:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="vendor/lenis.css">
+<link rel="stylesheet" href="styles.css">
+<script type="importmap">
+  { "imports": { "three": "./vendor/three.module.min.js" } }
+</script>
+</head>
+<body>
+
+<!-- The hall and the grey fog: one WebGL canvas behind the whole page -->
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="veil" id="veil" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="curtain" aria-hidden="true">
+  <div class="curtain-card">
+    <p class="curtain-name">Swetank Pandey</p>
+    <span class="curtain-line"><i></i></span>
+    <p class="curtain-note">Entering the hall</p>
+  </div>
+</div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a href="#top" class="wordmark">Swetank Pandey</a>
+  <nav aria-label="Primary">
+    <a href="#work">Work</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- ============ HERO: down the table, to the seat, into the fog ============ -->
+<section class="track hero-track" id="top" aria-label="Introduction">
+  <div class="stage">
+    <div class="intro" id="intro">
+      <h1 class="intro-name load" style="--i:0">Swetank Pandey</h1>
+      <p class="intro-sub load" style="--i:1">Design and development for the web</p>
+      <div class="scroll-cue load" style="--i:2"><span>Scroll to take your seat</span><i></i></div>
+    </div>
+
+    <div class="seat-copy seat-left" id="seatLeft">
+      <h2 class="seat-title">Quietly crafted work, for those who <em>notice the details.</em></h2>
+    </div>
+    <div class="seat-copy seat-right" id="seatRight">
+      <p>Now taking on commissions. I design and build fast, considered websites for businesses and people who want to look as good online as they are in person.</p>
+      <div class="btn-row">
+        <a href="#work" class="btn btn-solid">View work</a>
+        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+      </div>
+    </div>
+
+    <p class="fog-line" id="fogLine">Beyond the seat, the fog.</p>
+  </div>
+</section>
+
+<!-- ============ WORK: each project surfaces out of the fog ============ -->
+<section class="track work-track" id="work" aria-label="Selected work">
+  <div class="stage">
+    <div id="apparitions"><!-- built from projects.js --></div>
+  </div>
+</section>
+
+<main>
+  <!-- ============ SERVICES ============ -->
+  <section class="section approach" id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="h2" data-reveal>What I can <em>build for you.</em></h2>
+        <p class="section-lede" data-reveal>Four ways I can help, each built to last.</p>
+      </div>
+      <div class="services">
+        <article class="service" data-reveal>
+          <span class="numeral">i.</span>
+          <h3>Web design</h3>
+          <p>Considered layouts and typography that make a small business look established.</p>
+          <ul><li>Visual direction</li><li>Page layouts</li><li>Mobile-first design</li></ul>
+        </article>
+        <article class="service" data-reveal>
+          <span class="numeral">ii.</span>
+          <h3>Development</h3>
+          <p>Hand-built sites that load fast, work everywhere and are easy to update.</p>
+          <ul><li>Business and portfolio sites</li><li>Web apps</li><li>SEO-ready builds</li></ul>
+        </article>
+        <article class="service" data-reveal>
+          <span class="numeral">iii.</span>
+          <h3>Redesigns</h3>
+          <p>An outdated site rebuilt with a sharper look, without losing what already works.</p>
+          <ul><li>Site audit</li><li>Content restructure</li><li>Performance fixes</li></ul>
+        </article>
+        <article class="service" data-reveal>
+          <span class="numeral">iv.</span>
+          <h3>Care and support</h3>
+          <p>Ongoing updates and small improvements once the site is live.</p>
+          <ul><li>Monthly updates</li><li>Hosting setup</li><li>Analytics</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section approach" id="contact">
+    <div class="wrap contact">
+      <div class="contact-intro">
+        <h2 class="h2" data-reveal>Take a seat <em>at the table.</em></h2>
+        <p class="lede" data-reveal>Tell me what you're trying to build. I reply to every enquiry within two working days.</p>
+        <dl class="details" data-reveal>
+          <div><dt>Email</dt><dd><a href="mailto:luminex.pandey@gmail.com">luminex.pandey@gmail.com</a></dd></div>
+          <div><dt>Based in</dt><dd>New Delhi, India &nbsp;·&nbsp; IST (UTC+5:30)</dd></div>
+          <div><dt>Availability</dt><dd>Taking on new projects</dd></div>
+          <div><dt>Elsewhere</dt><dd><a href="https://github.com/Luminex28" target="_blank" rel="noopener">GitHub</a></dd></div>
+        </dl>
+      </div>
+
+      <form class="form" id="contactForm" novalidate data-reveal>
+        <div class="field">
+          <label for="f-name">Your name</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required>
+          <span class="err" aria-live="polite"></span>
+        </div>
+        <div class="field">
+          <label for="f-email">Email</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" required>
+          <span class="err" aria-live="polite"></span>
+        </div>
+        <div class="field">
+          <label for="f-type">What do you need?</label>
+          <select id="f-type" name="type">
+            <option>A website</option>
+            <option>A web app</option>
+            <option>A redesign</option>
+            <option>Ongoing support</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-budget">Size (optional)</label>
+          <select id="f-budget" name="budget">
+            <option value="">Prefer to discuss</option>
+            <option>Small (a single page)</option>
+            <option>Medium (a few pages)</option>
+            <option>Large (a full site or app)</option>
+          </select>
+        </div>
+        <div class="field field-wide">
+          <label for="f-msg">Tell me about the project</label>
+          <textarea id="f-msg" name="message" rows="4" required></textarea>
+          <span class="err" aria-live="polite"></span>
+        </div>
+        <div class="form-foot field-wide">
+          <button type="submit" class="btn btn-solid">Send enquiry</button>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <span class="wordmark">Swetank Pandey</span>
+  <span>© 2026 Swetank Pandey</span>
+  <a href="#top">Back to top ↑</a>
+</footer>
+
+<script src="vendor/lenis.min.js"></script>
+<script src="projects.js"></script>
+<script type="module" src="main.js"></script>
+</body>
+</html>
